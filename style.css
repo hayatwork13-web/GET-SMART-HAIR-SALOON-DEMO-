@@ -1,0 +1,155 @@
+/* 
+ * Get Smart Hair Saloon - Premium Custom Styling
+ * Color Variables Map:
+ * Primary Background: #0F172A
+ * Secondary Background: #1E293B
+ * Accent Gold: #D4AF37
+ * Highlight Champagne: #F5D77A
+ * Cards Background: #1F2937
+ * Borders: #334155
+ */
+
+/* Custom premium scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0F172A;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #1E293B;
+    border: 1px solid #334155;
+    border-radius: 0px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #D4AF37;
+}
+
+/* Animated Diagonal Barber Pole stripe effect */
+@keyframes barberPole {
+    0% {
+        background-position: 0% 0%;
+    }
+    100% {
+        background-position: 200px 400px;
+    }
+}
+
+.barber-pole-diagonal {
+    background-size: 100px 100px;
+    background-image: linear-gradient(
+        45deg,
+        rgba(212, 175, 55, 0.15) 25%,
+        transparent 25%,
+        transparent 50%,
+        rgba(212, 175, 55, 0.15) 50%,
+        rgba(212, 175, 55, 0.15) 75%,
+        transparent 75%,
+        transparent
+    );
+    animation: barberPole 12s linear infinite;
+}
+
+/* Shimmer Light hover scanner */
+@keyframes shimmerScan {
+    0% {
+        transform: translateX(-100%) skewX(-15deg);
+    }
+    100% {
+        transform: translateX(100%) skewX(-15deg);
+    }
+}
+
+.animate-shimmer {
+    animation: shimmerScan 2.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+/* Header Glassmorphic background swap on scroll */
+.header-scrolled {
+    background-color: rgba(15, 23, 42, 0.95) !important;
+    backdrop-filter: blur(12px) !important;
+    border-bottom: 1px solid #334155 !important;
+}
+
+.header-scrolled #nav-container {
+    height: 5.5rem !important; /* Slightly more compact on scroll */
+}
+
+/* Active navigation link highlight lines */
+.nav-link {
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -6px;
+    left: 0;
+    width: 0;
+    height: 1.5px;
+    background-color: #D4AF37;
+    transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 100%;
+}
+
+.nav-link.active {
+    color: #D4AF37 !important;
+}
+
+/* Scroll Reveal animation classes */
+.reveal-item {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1), transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.reveal-item.revealed {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Card hover scaling and border lighting transitions */
+.service-card {
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.service-card:hover {
+    transform: translateY(-6px);
+}
+
+.showcase-card {
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.showcase-card:hover {
+    transform: translateY(-4px);
+}
+
+/* Interactive elements styles */
+select {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%23D4AF37' stroke-width='2'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' d='M19 9l-7 7-7-7' /%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    background-size: 1.25rem;
+}
+
+/* Input highlights */
+input:focus, select:focus, textarea:focus {
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.15);
+}
+
+/* Date picker color alignment */
+::-webkit-calendar-picker-indicator {
+    filter: invert(72%) sepia(35%) saturate(718%) hue-rotate(1deg) brightness(95%) contrast(85%);
+    cursor: pointer;
+}

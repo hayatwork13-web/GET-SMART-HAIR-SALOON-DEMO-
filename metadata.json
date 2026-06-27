@@ -1,0 +1,6 @@
+{
+  "name": "Get Smart Hair Saloon",
+  "description": "Premium Men's Hair Salon & Grooming Studio in Hyderabad, Pakistan",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

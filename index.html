@@ -1,0 +1,1256 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get Smart Hair Saloon | Premium Men's Grooming Studio Hyderabad</title>
+    <meta name="description" content="Experience high-end grooming at Get Smart Hair Saloon in Hyderabad, Pakistan. Premium haircuts, executive beard styling, and contemporary luxury grooming services for gentlemen.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0F172A',     // Primary Background
+                        secondary: '#1E293B',   // Secondary Background
+                        accent: '#D4AF37',      // Premium Gold Accent
+                        highlight: '#F5D77A',   // Luxury Champagne Highlight
+                        cardBg: '#1F2937',      // Deep Gray Cards
+                        mutedText: '#CBD5E1',   // Muted gray-blue
+                        borderCol: '#334155',   // Slate border
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Space Grotesk', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    boxShadow: {
+                        'gold-glow': '0 0 15px rgba(212, 175, 55, 0.15)',
+                        'gold-glow-hover': '0 0 25px rgba(212, 175, 55, 0.3)',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom Style Sheet Link -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-primary text-white font-sans overflow-x-hidden antialiased selection:bg-accent selection:text-primary">
+
+    <!-- Header / Navigation -->
+    <header id="main-header" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 border-b border-transparent">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20 sm:h-24 transition-all duration-300" id="nav-container">
+                <!-- Logo -->
+                <a href="#home" id="nav-logo" class="flex flex-col group">
+                    <span class="font-display font-bold text-lg sm:text-2xl tracking-[0.15em] text-white transition-all duration-300 group-hover:text-accent">GET SMART</span>
+                    <span class="font-mono text-[9px] sm:text-[10px] tracking-[0.45em] text-accent font-semibold -mt-1 uppercase">Hair Saloon</span>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center space-x-6 lg:space-x-8" id="desktop-nav">
+                    <a href="#home" class="nav-link text-sm uppercase tracking-wider font-semibold hover:text-accent transition-colors duration-300">Home</a>
+                    <a href="#about" class="nav-link text-sm uppercase tracking-wider font-semibold hover:text-accent transition-colors duration-300">About</a>
+                    <a href="#services" class="nav-link text-sm uppercase tracking-wider font-semibold hover:text-accent transition-colors duration-300">Services</a>
+                    <a href="#experience" class="nav-link text-sm uppercase tracking-wider font-semibold hover:text-accent transition-colors duration-300">Experience</a>
+                    <a href="#showcase" class="nav-link text-sm uppercase tracking-wider font-semibold hover:text-accent transition-colors duration-300">Showcase</a>
+                    <a href="#testimonials" class="nav-link text-sm uppercase tracking-wider font-semibold hover:text-accent transition-colors duration-300">Reviews</a>
+                    <a href="#contact" class="nav-link text-sm uppercase tracking-wider font-semibold hover:text-accent transition-colors duration-300">Contact</a>
+                </nav>
+
+                <!-- Action Button -->
+                <div class="hidden md:flex items-center">
+                    <a href="#contact" id="btn-header-book" class="inline-flex items-center justify-center px-5 py-2.5 border border-accent text-accent text-xs uppercase tracking-widest font-bold bg-transparent hover:bg-accent hover:text-primary transition-all duration-300 rounded-none shadow-gold-glow">
+                        Book Now
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Toggle Button -->
+                <button id="mobile-menu-btn" class="md:hidden flex items-center justify-center text-white focus:outline-none p-2" aria-label="Toggle Menu">
+                    <i data-lucide="menu" class="w-7 h-7" id="menu-icon"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer Menu -->
+        <div id="mobile-menu-drawer" class="fixed inset-0 top-20 bg-primary/98 backdrop-blur-md transform translate-x-full transition-transform duration-300 ease-in-out md:hidden flex flex-col justify-between p-8 border-t border-borderCol">
+            <nav class="flex flex-col space-y-6">
+                <a href="#home" class="mobile-nav-link text-lg uppercase tracking-widest font-bold hover:text-accent border-b border-borderCol pb-2">Home</a>
+                <a href="#about" class="mobile-nav-link text-lg uppercase tracking-widest font-bold hover:text-accent border-b border-borderCol pb-2">About Us</a>
+                <a href="#services" class="mobile-nav-link text-lg uppercase tracking-widest font-bold hover:text-accent border-b border-borderCol pb-2">Grooming Services</a>
+                <a href="#experience" class="mobile-nav-link text-lg uppercase tracking-widest font-bold hover:text-accent border-b border-borderCol pb-2">Our Experience</a>
+                <a href="#showcase" class="mobile-nav-link text-lg uppercase tracking-widest font-bold hover:text-accent border-b border-borderCol pb-2">Style Showcase</a>
+                <a href="#testimonials" class="mobile-nav-link text-lg uppercase tracking-widest font-bold hover:text-accent border-b border-borderCol pb-2">Reviews</a>
+                <a href="#contact" class="mobile-nav-link text-lg uppercase tracking-widest font-bold hover:text-accent border-b border-borderCol pb-2">Contact</a>
+            </nav>
+            <div class="flex flex-col space-y-4">
+                <a href="#contact" class="mobile-action-btn flex items-center justify-center py-4 bg-accent text-primary uppercase tracking-widest font-bold text-sm">
+                    Book Appointment
+                </a>
+                <a href="https://wa.me/923453602565?text=Hello%20Get%20Smart%20Hair%20Saloon%2C%20I%20would%20like%20to%20book%20a%20haircut%20appointment." target="_blank" rel="noopener noreferrer" class="mobile-action-btn flex items-center justify-center py-4 border border-green-500 text-green-500 uppercase tracking-widest font-bold text-sm bg-transparent">
+                    <i data-lucide="message-square" class="w-4 h-4 mr-2"></i> WhatsApp Chat
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 1. Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center pt-28 pb-16 overflow-hidden">
+        <!-- Visual Background Accents -->
+        <div class="absolute inset-0 bg-radial-gradient from-secondary/50 via-primary to-primary pointer-events-none"></div>
+        <div class="absolute -top-[20%] -left-[10%] w-[50%] h-[50%] rounded-full bg-accent/5 blur-[120px] pointer-events-none"></div>
+        <div class="absolute -bottom-[20%] -right-[10%] w-[50%] h-[50%] rounded-full bg-accent/5 blur-[120px] pointer-events-none"></div>
+        
+        <!-- Abstract Barber Pole Aesthetic -->
+        <div class="absolute right-0 top-0 h-full w-[20%] opacity-10 pointer-events-none hidden lg:block overflow-hidden">
+            <div class="barber-pole-diagonal w-full h-[200%] bg-gradient-to-b from-transparent via-accent/20 to-transparent"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+                <!-- Left Text Content -->
+                <div class="lg:col-span-7 flex flex-col justify-center text-left" id="hero-content">
+                    <div class="inline-flex items-center space-x-2 border border-accent/20 px-3 py-1.5 self-start mb-6 bg-secondary/30 backdrop-blur-sm">
+                        <span class="w-2 h-2 rounded-full bg-accent animate-ping"></span>
+                        <span class="font-mono text-[11px] sm:text-xs tracking-[0.15em] uppercase text-accent font-semibold">Premium Gentlemen's Lounge</span>
+                    </div>
+
+                    <h1 class="font-display font-bold text-5xl sm:text-6xl lg:text-7xl tracking-tight leading-none text-white mb-6">
+                        Look Smart. <br>
+                        <span class="text-accent relative inline-block">
+                            Stay Sharp.
+                            <span class="absolute left-0 bottom-2 w-full h-[3px] bg-accent/30"></span>
+                        </span>
+                    </h1>
+
+                    <p class="text-mutedText text-base sm:text-lg lg:text-xl font-normal max-w-2xl mb-10 leading-relaxed">
+                        Premium haircuts, beard styling and modern grooming services for gentlemen who appreciate quality and style.
+                    </p>
+
+                    <!-- CTAs -->
+                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center space-y-4 sm:space-y-0 sm:space-x-4 mb-14">
+                        <a href="#contact" class="flex items-center justify-center px-8 py-4 bg-accent text-primary font-bold uppercase tracking-widest text-xs hover:bg-highlight hover:shadow-gold-glow-hover transition-all duration-300">
+                            Book Appointment
+                        </a>
+                        <a href="https://wa.me/923453602565?text=Hello%20Get%20Smart%20Hair%20Saloon%2C%20I%20would%20like%20to%20book%20a%20haircut%20appointment." target="_blank" rel="noopener noreferrer" class="flex items-center justify-center px-8 py-4 border border-accent/40 text-white font-bold uppercase tracking-widest text-xs bg-secondary/20 hover:border-accent hover:bg-secondary/40 transition-all duration-300">
+                            <i data-lucide="message-square" class="w-4 h-4 mr-2 text-accent"></i> Chat on WhatsApp
+                        </a>
+                    </div>
+
+                    <!-- Statistics grid inside hero -->
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-6 border-t border-borderCol pt-8">
+                        <div class="flex flex-col">
+                            <span class="font-display text-2xl sm:text-3xl font-bold text-accent">38+</span>
+                            <span class="font-mono text-[10px] tracking-wider text-mutedText uppercase mt-1">Happy Clients</span>
+                        </div>
+                        <div class="flex flex-col">
+                            <span class="font-display text-2xl sm:text-3xl font-bold text-accent flex items-center">
+                                4.2
+                                <i data-lucide="star" class="w-5 h-5 ml-1 fill-accent text-accent inline-block"></i>
+                            </span>
+                            <span class="font-mono text-[10px] tracking-wider text-mutedText uppercase mt-1">Google Rating</span>
+                        </div>
+                        <div class="flex flex-col">
+                            <span class="font-display text-2xl sm:text-3xl font-bold text-accent">Expert</span>
+                            <span class="font-mono text-[10px] tracking-wider text-mutedText uppercase mt-1">Barbers Team</span>
+                        </div>
+                        <div class="flex flex-col">
+                            <span class="font-display text-2xl sm:text-3xl font-bold text-accent">Modern</span>
+                            <span class="font-mono text-[10px] tracking-wider text-mutedText uppercase mt-1">Grooming Tech</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Visual Side -->
+                <div class="lg:col-span-5 relative flex items-center justify-center" id="hero-graphic">
+                    <div class="relative w-72 h-72 sm:w-96 sm:h-96 lg:w-[400px] lg:h-[400px]">
+                        <!-- Elegant Geometric Outer Ring -->
+                        <div class="absolute inset-0 rounded-full border border-accent/20 animate-[spin_40s_linear_infinite]"></div>
+                        <!-- Secondary Rotating Grid -->
+                        <div class="absolute inset-6 rounded-full border-2 border-dashed border-borderCol/50 animate-[spin_20s_linear_infinite_reverse]"></div>
+                        <!-- Inner Card with Mirror Effect representing Salon -->
+                        <div class="absolute inset-12 bg-gradient-to-tr from-cardBg to-secondary border border-borderCol flex flex-col items-center justify-center p-8 text-center overflow-hidden group shadow-2xl">
+                            <!-- Shimmer Light Overlay -->
+                            <div class="absolute inset-0 bg-gradient-to-r from-transparent via-white/5 to-transparent -translate-x-full group-hover:animate-shimmer"></div>
+                            
+                            <i data-lucide="scissors" class="w-12 h-12 text-accent mb-6 animate-pulse"></i>
+                            <h3 class="font-display font-semibold text-xl tracking-wider uppercase mb-2">Get Smart</h3>
+                            <p class="text-xs text-mutedText font-mono tracking-widest uppercase mb-4">Grooming Code</p>
+                            <div class="w-12 h-[1px] bg-accent mb-4"></div>
+                            <p class="text-[11px] sm:text-xs text-mutedText max-w-xs leading-relaxed italic">
+                                "Hairdressing is not just a job, it's an art of bringing out self-expression."
+                            </p>
+                            
+                            <!-- Gold accent corner decorators -->
+                            <div class="absolute top-4 left-4 w-3 h-3 border-t border-l border-accent"></div>
+                            <div class="absolute top-4 right-4 w-3 h-3 border-t border-r border-accent"></div>
+                            <div class="absolute bottom-4 left-4 w-3 h-3 border-b border-l border-accent"></div>
+                            <div class="absolute bottom-4 right-4 w-3 h-3 border-b border-r border-accent"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. About Us Section -->
+    <section id="about" class="py-24 bg-secondary/30 border-y border-borderCol relative overflow-hidden">
+        <div class="absolute -top-[15%] -right-[15%] w-[40%] h-[40%] rounded-full bg-accent/3 blur-[100px] pointer-events-none"></div>
+        <div class="absolute -bottom-[15%] -left-[15%] w-[40%] h-[40%] rounded-full bg-accent/3 blur-[100px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Image/Aesthetic Side -->
+                <div class="lg:col-span-5 order-2 lg:order-1">
+                    <div class="relative max-w-md mx-auto">
+                        <!-- Background abstract gold geometry -->
+                        <div class="absolute -top-4 -left-4 w-full h-full border-2 border-accent/20 z-0"></div>
+                        
+                        <!-- Main Content Card -->
+                        <div class="relative bg-cardBg border border-borderCol p-8 sm:p-10 z-10 shadow-2xl">
+                            <div class="space-y-6">
+                                <div class="flex items-center justify-between border-b border-borderCol pb-4">
+                                    <span class="font-mono text-xs uppercase tracking-widest text-accent">Established</span>
+                                    <span class="font-mono text-sm font-semibold text-white">Est. 2019</span>
+                                </div>
+                                <div class="flex items-center justify-between border-b border-borderCol pb-4">
+                                    <span class="font-mono text-xs uppercase tracking-widest text-accent">Location</span>
+                                    <span class="font-mono text-sm font-semibold text-white">Hyderabad, PK</span>
+                                </div>
+                                <div class="flex items-center justify-between border-b border-borderCol pb-4">
+                                    <span class="font-mono text-xs uppercase tracking-widest text-accent">Philosophy</span>
+                                    <span class="font-mono text-sm font-semibold text-white">Executive Grooming</span>
+                                </div>
+                                <div class="pt-4 flex flex-col">
+                                    <span class="font-display text-4xl font-extrabold text-accent">4.2★</span>
+                                    <span class="text-xs text-mutedText mt-1">Highly rated on Google reviews</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Accent border -->
+                        <div class="absolute -bottom-4 -right-4 w-1/2 h-1/2 border-b-2 border-r-2 border-accent z-0"></div>
+                    </div>
+                </div>
+
+                <!-- Text Side -->
+                <div class="lg:col-span-7 order-1 lg:order-2">
+                    <div class="inline-flex items-center space-x-2 border-b border-accent/30 pb-2 mb-6">
+                        <span class="font-mono text-xs uppercase tracking-[0.2em] text-accent font-semibold">Craftsmanship & Prestige</span>
+                    </div>
+
+                    <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl tracking-tight mb-6">
+                        The Master Groomers of <span class="text-accent">Get Smart</span>
+                    </h2>
+
+                    <p class="text-mutedText text-base sm:text-lg mb-6 leading-relaxed">
+                        Located at 5 Auto Bahn Road, Hyderabad, Pakistan, <strong>Get Smart Hair Saloon</strong> is a sanctuary of prestige, modern technique, and premium men's care. We have redefined the traditional barbershop experience into an executive grooming studio.
+                    </p>
+
+                    <p class="text-mutedText text-base mb-8 leading-relaxed">
+                        Our barbers aren't just staff—they are artisans of hair and beard. We blend meticulous classic styles with contemporary cutting-edge hair trends to ensure that every client walks out looking completely smart and staying perfectly sharp.
+                    </p>
+
+                    <!-- Core Pillars -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-10">
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 bg-secondary border border-accent/20 p-2 mr-4">
+                                <i data-lucide="award" class="w-5 h-5 text-accent"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-display font-semibold text-base text-white mb-1">Tailored Excellence</h4>
+                                <p class="text-xs text-mutedText">We study your face shape and hair texture for custom consultations.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 bg-secondary border border-accent/20 p-2 mr-4">
+                                <i data-lucide="sparkles" class="w-5 h-5 text-accent"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-display font-semibold text-base text-white mb-1">Elite Hygiene</h4>
+                                <p class="text-xs text-mutedText">Sanitized tools, disposable supplies, and top-tier product brands.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#services" class="inline-flex items-center font-mono text-xs uppercase tracking-widest text-accent hover:text-highlight transition-colors duration-300">
+                        Explore Grooming Services <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Premium Services Section -->
+    <section id="services" class="py-24 relative overflow-hidden">
+        <!-- Background accents -->
+        <div class="absolute top-[20%] left-0 w-[40%] h-[40%] rounded-full bg-accent/2 blur-[120px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="font-mono text-xs uppercase tracking-[0.2em] text-accent font-semibold block mb-3">Service Menu</span>
+                <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl tracking-tight mb-4">Grooming Masterclass</h2>
+                <div class="w-20 h-[1px] bg-accent mx-auto mb-6"></div>
+                <p class="text-mutedText text-sm sm:text-base">
+                    Every service is delivered with unmatched precision, utilizing luxury products and personalized techniques to match your status.
+                </p>
+            </div>
+
+            <!-- Services Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- 1. Classic Haircut -->
+                <div class="service-card bg-cardBg border border-borderCol p-6 sm:p-8 relative flex flex-col justify-between group transition-all duration-300 hover:border-accent hover:shadow-gold-glow">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="p-3 bg-secondary/80 border border-borderCol text-accent group-hover:bg-accent group-hover:text-primary transition-all duration-300">
+                                <i data-lucide="scissors" class="w-6 h-6"></i>
+                            </div>
+                            <span class="font-mono text-xs text-accent uppercase font-bold tracking-wider">Premium</span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-white mb-3 tracking-wide">Classic Haircut</h3>
+                        <p class="text-xs text-mutedText leading-relaxed mb-6">
+                            Tailored haircut matching your hair type, scalp structure, and stylistic preference. Includes premium hot towel wash.
+                        </p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-borderCol">
+                        <span class="font-mono text-sm font-semibold text-highlight">PKR 1,500</span>
+                        <span class="font-mono text-[10px] text-mutedText uppercase tracking-wider">35 Mins</span>
+                    </div>
+                </div>
+
+                <!-- 2. Skin Fade -->
+                <div class="service-card bg-cardBg border border-borderCol p-6 sm:p-8 relative flex flex-col justify-between group transition-all duration-300 hover:border-accent hover:shadow-gold-glow">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="p-3 bg-secondary/80 border border-borderCol text-accent group-hover:bg-accent group-hover:text-primary transition-all duration-300">
+                                <i data-lucide="sparkles" class="w-6 h-6"></i>
+                            </div>
+                            <span class="font-mono text-xs text-accent uppercase font-bold tracking-wider">Sharp</span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-white mb-3 tracking-wide">Skin Fade</h3>
+                        <p class="text-xs text-mutedText leading-relaxed mb-6">
+                            Ultra-sharp precision fading from skin level. High, mid, or low fade option, custom blended to perfection.
+                        </p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-borderCol">
+                        <span class="font-mono text-sm font-semibold text-highlight">PKR 1,800</span>
+                        <span class="font-mono text-[10px] text-mutedText uppercase tracking-wider">45 Mins</span>
+                    </div>
+                </div>
+
+                <!-- 3. Beard Styling -->
+                <div class="service-card bg-cardBg border border-borderCol p-6 sm:p-8 relative flex flex-col justify-between group transition-all duration-300 hover:border-accent hover:shadow-gold-glow">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="p-3 bg-secondary/80 border border-borderCol text-accent group-hover:bg-accent group-hover:text-primary transition-all duration-300">
+                                <i data-lucide="crown" class="w-6 h-6"></i>
+                            </div>
+                            <span class="font-mono text-xs text-accent uppercase font-bold tracking-wider">Royal</span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-white mb-3 tracking-wide">Beard Styling</h3>
+                        <p class="text-xs text-mutedText leading-relaxed mb-6">
+                            Complete beard sculpt matching jaw profile, sharp outline detailing, premium oil wash, and conditioning.
+                        </p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-borderCol">
+                        <span class="font-mono text-sm font-semibold text-highlight">PKR 1,200</span>
+                        <span class="font-mono text-[10px] text-mutedText uppercase tracking-wider">30 Mins</span>
+                    </div>
+                </div>
+
+                <!-- 4. Beard Trimming -->
+                <div class="service-card bg-cardBg border border-borderCol p-6 sm:p-8 relative flex flex-col justify-between group transition-all duration-300 hover:border-accent hover:shadow-gold-glow">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="p-3 bg-secondary/80 border border-borderCol text-accent group-hover:bg-accent group-hover:text-primary transition-all duration-300">
+                                <i data-lucide="zap" class="w-6 h-6"></i>
+                            </div>
+                            <span class="font-mono text-xs text-accent uppercase font-bold tracking-wider">Clean</span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-white mb-3 tracking-wide">Beard Trimming</h3>
+                        <p class="text-xs text-mutedText leading-relaxed mb-6">
+                            Quick scissor trim and shaver styling. Perfect for maintaining a professional look with rapid execution.
+                        </p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-borderCol">
+                        <span class="font-mono text-sm font-semibold text-highlight">PKR 800</span>
+                        <span class="font-mono text-[10px] text-mutedText uppercase tracking-wider">20 Mins</span>
+                    </div>
+                </div>
+
+                <!-- 5. Hair Wash -->
+                <div class="service-card bg-cardBg border border-borderCol p-6 sm:p-8 relative flex flex-col justify-between group transition-all duration-300 hover:border-accent hover:shadow-gold-glow">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="p-3 bg-secondary/80 border border-borderCol text-accent group-hover:bg-accent group-hover:text-primary transition-all duration-300">
+                                <i data-lucide="droplet" class="w-6 h-6"></i>
+                            </div>
+                            <span class="font-mono text-xs text-accent uppercase font-bold tracking-wider">Relax</span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-white mb-3 tracking-wide">Hair Wash</h3>
+                        <p class="text-xs text-mutedText leading-relaxed mb-6">
+                            Scalp clarifying wash with premium tea tree shampoo, deep hair conditioning, and elegant styling.
+                        </p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-borderCol">
+                        <span class="font-mono text-sm font-semibold text-highlight">PKR 600</span>
+                        <span class="font-mono text-[10px] text-mutedText uppercase tracking-wider">15 Mins</span>
+                    </div>
+                </div>
+
+                <!-- 6. Hair Coloring -->
+                <div class="service-card bg-cardBg border border-borderCol p-6 sm:p-8 relative flex flex-col justify-between group transition-all duration-300 hover:border-accent hover:shadow-gold-glow">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="p-3 bg-secondary/80 border border-borderCol text-accent group-hover:bg-accent group-hover:text-primary transition-all duration-300">
+                                <i data-lucide="brush" class="w-6 h-6"></i>
+                            </div>
+                            <span class="font-mono text-xs text-accent uppercase font-bold tracking-wider">Signature</span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-white mb-3 tracking-wide">Hair Coloring</h3>
+                        <p class="text-xs text-mutedText leading-relaxed mb-6">
+                            Grey coverage, global coloring, or premium highlights. Using top ammonia-free, hair-healthy dyes.
+                        </p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-borderCol">
+                        <span class="font-mono text-sm font-semibold text-highlight">PKR 3,000</span>
+                        <span class="font-mono text-[10px] text-mutedText uppercase tracking-wider">60 Mins</span>
+                    </div>
+                </div>
+
+                <!-- 7. Hair Spa -->
+                <div class="service-card bg-cardBg border border-borderCol p-6 sm:p-8 relative flex flex-col justify-between group transition-all duration-300 hover:border-accent hover:shadow-gold-glow">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="p-3 bg-secondary/80 border border-borderCol text-accent group-hover:bg-accent group-hover:text-primary transition-all duration-300">
+                                <i data-lucide="wind" class="w-6 h-6"></i>
+                            </div>
+                            <span class="font-mono text-xs text-accent uppercase font-bold tracking-wider">Luxury</span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-white mb-3 tracking-wide">Hair Spa</h3>
+                        <p class="text-xs text-mutedText leading-relaxed mb-6">
+                            Keratin-enriched deep conditioning, anti-frizz steam ritual, and follicle strengthening treatment.
+                        </p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-borderCol">
+                        <span class="font-mono text-sm font-semibold text-highlight">PKR 3,500</span>
+                        <span class="font-mono text-[10px] text-mutedText uppercase tracking-wider">50 Mins</span>
+                    </div>
+                </div>
+
+                <!-- 8. Head Massage -->
+                <div class="service-card bg-cardBg border border-borderCol p-6 sm:p-8 relative flex flex-col justify-between group transition-all duration-300 hover:border-accent hover:shadow-gold-glow">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="p-3 bg-secondary/80 border border-borderCol text-accent group-hover:bg-accent group-hover:text-primary transition-all duration-300">
+                                <i data-lucide="flower2" class="w-6 h-6"></i>
+                            </div>
+                            <span class="font-mono text-xs text-accent uppercase font-bold tracking-wider">Therapy</span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-white mb-3 tracking-wide">Head Massage</h3>
+                        <p class="text-xs text-mutedText leading-relaxed mb-6">
+                            Indulgent acupressure massage with cooling herbal oils. Relieves mental stress and stimulates blood flow.
+                        </p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-borderCol">
+                        <span class="font-mono text-sm font-semibold text-highlight">PKR 1,000</span>
+                        <span class="font-mono text-[10px] text-mutedText uppercase tracking-wider">25 Mins</span>
+                    </div>
+                </div>
+
+                <!-- 9. Kids Haircut -->
+                <div class="service-card bg-cardBg border border-borderCol p-6 sm:p-8 relative flex flex-col justify-between group transition-all duration-300 hover:border-accent hover:shadow-gold-glow">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="p-3 bg-secondary/80 border border-borderCol text-accent group-hover:bg-accent group-hover:text-primary transition-all duration-300">
+                                <i data-lucide="smile" class="w-6 h-6"></i>
+                            </div>
+                            <span class="font-mono text-xs text-accent uppercase font-bold tracking-wider">Friendly</span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-white mb-3 tracking-wide">Kids Haircut</h3>
+                        <p class="text-xs text-mutedText leading-relaxed mb-6">
+                            Gentle, fun, and fast haircutting for boys under 12. Ensuring a relaxed and friendly styling environment.
+                        </p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-borderCol">
+                        <span class="font-mono text-sm font-semibold text-highlight">PKR 1,000</span>
+                        <span class="font-mono text-[10px] text-mutedText uppercase tracking-wider">25 Mins</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stylist Consultation Banner -->
+            <div id="styling-consultation" class="mt-12 bg-gradient-to-r from-secondary/80 to-cardBg border border-accent/20 p-8 flex flex-col md:flex-row items-center justify-between shadow-lg">
+                <div class="flex items-center space-x-5 mb-6 md:mb-0">
+                    <div class="p-4 bg-primary border border-borderCol text-accent hidden sm:block">
+                        <i data-lucide="user-check" class="w-8 h-8"></i>
+                    </div>
+                    <div>
+                        <span class="font-mono text-[10px] uppercase tracking-widest text-accent font-semibold">Complimentary Addition</span>
+                        <h3 class="font-display font-bold text-xl text-white mt-1">Grooming & Styling Consultation</h3>
+                        <p class="text-xs text-mutedText mt-1 max-w-xl">
+                            Our master barbers analyze your hair density, natural growth patterns, and face geometry to advise on the absolute best style code.
+                        </p>
+                    </div>
+                </div>
+                <a href="#contact" class="px-6 py-3.5 bg-accent text-primary font-bold uppercase tracking-widest text-xs hover:bg-highlight hover:shadow-gold-glow transition-all duration-300 whitespace-nowrap">
+                    Request Consultation
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Smart Grooming Experience Section -->
+    <section id="experience" class="py-24 bg-secondary/30 border-y border-borderCol relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-[40%] h-[40%] rounded-full bg-accent/2 blur-[100px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <!-- Grid Layout -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <!-- Text / Highlight Info -->
+                <div>
+                    <span class="font-mono text-xs uppercase tracking-[0.2em] text-accent font-semibold block mb-3">Our Rituals</span>
+                    <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl tracking-tight mb-6">The Smart Grooming Code</h2>
+                    <p class="text-mutedText text-base mb-10 leading-relaxed">
+                        We don't simply cut hair. We create a refined atmosphere and execute personalized grooming systems to let your character radiate strength and sharp elegance.
+                    </p>
+
+                    <!-- Experience Pillars -->
+                    <div class="space-y-8">
+                        <!-- 1. Personalized Styling -->
+                        <div class="flex">
+                            <div class="flex-shrink-0 flex items-center justify-center w-12 h-12 bg-cardBg border border-borderCol text-accent font-mono text-sm font-bold">
+                                01
+                            </div>
+                            <div class="ml-5">
+                                <h4 class="font-display font-bold text-lg text-white mb-2">Personalized Styling</h4>
+                                <p class="text-xs sm:text-sm text-mutedText leading-relaxed">
+                                    Every appointment begins with an inspection of facial bone structure and natural hair movement to map out a fully custom aesthetic path.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- 2. Professional Consultation -->
+                        <div class="flex">
+                            <div class="flex-shrink-0 flex items-center justify-center w-12 h-12 bg-cardBg border border-borderCol text-accent font-mono text-sm font-bold">
+                                02
+                            </div>
+                            <div class="ml-5">
+                                <h4 class="font-display font-bold text-lg text-white mb-2">Professional Consultation</h4>
+                                <p class="text-xs sm:text-sm text-mutedText leading-relaxed">
+                                    Continuous dialogue on style preservation. We instruct you on blow-drying patterns, wax setups, and volume creation.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- 3. Modern Hair Trends -->
+                        <div class="flex">
+                            <div class="flex-shrink-0 flex items-center justify-center w-12 h-12 bg-cardBg border border-borderCol text-accent font-mono text-sm font-bold">
+                                03
+                            </div>
+                            <div class="ml-5">
+                                <h4 class="font-display font-bold text-lg text-white mb-2">Modern Hair Trends</h4>
+                                <p class="text-xs sm:text-sm text-mutedText leading-relaxed">
+                                    From classic executive pompadours to textured fringe fades and crop cuts, our stylists continuously evolve to perform elite trending designs.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- 4. Premium Hair Products -->
+                        <div class="flex">
+                            <div class="flex-shrink-0 flex items-center justify-center w-12 h-12 bg-cardBg border border-borderCol text-accent font-mono text-sm font-bold">
+                                04
+                            </div>
+                            <div class="ml-5">
+                                <h4 class="font-display font-bold text-lg text-white mb-2">Premium Hair Products</h4>
+                                <p class="text-xs sm:text-sm text-mutedText leading-relaxed">
+                                    We exclusively formulate and style using organic pomades, clarifying hair elixirs, beard balms, and sulfate-free luxury shampoos.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- 5. Hygienic Environment -->
+                        <div class="flex">
+                            <div class="flex-shrink-0 flex items-center justify-center w-12 h-12 bg-cardBg border border-borderCol text-accent font-mono text-sm font-bold">
+                                05
+                            </div>
+                            <div class="ml-5">
+                                <h4 class="font-display font-bold text-lg text-white mb-2">Hygienic Environment</h4>
+                                <p class="text-xs sm:text-sm text-mutedText leading-relaxed">
+                                    Sterilized barbershop equipment, fresh blade practices, personal neck strips, and meticulous workstation sanitization after every guest.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Geometric Visual Showcase representing "Luxury Grooming Experience" -->
+                <div class="relative flex items-center justify-center">
+                    <div class="relative w-full max-w-md aspect-square bg-cardBg border border-borderCol p-8 flex flex-col justify-between shadow-2xl">
+                        <!-- Corner Gold Borders -->
+                        <div class="absolute top-0 left-0 w-8 h-8 border-t-2 border-l-2 border-accent"></div>
+                        <div class="absolute bottom-0 right-0 w-8 h-8 border-b-2 border-r-2 border-accent"></div>
+                        
+                        <!-- Geometric graphics inside -->
+                        <div class="border border-borderCol flex-1 flex flex-col justify-center items-center p-6 text-center space-y-6">
+                            <div class="relative">
+                                <div class="w-20 h-20 rounded-full border border-accent flex items-center justify-center">
+                                    <i data-lucide="shield-check" class="w-10 h-10 text-accent"></i>
+                                </div>
+                                <div class="absolute -bottom-1 -right-1 bg-accent text-primary text-[10px] font-mono font-bold px-1.5 py-0.5 uppercase tracking-wider">
+                                    Elite
+                                </div>
+                            </div>
+
+                            <div>
+                                <h3 class="font-display font-bold text-2xl uppercase tracking-widest text-white">SAFETY & PRESTIGE</h3>
+                                <p class="text-xs text-accent font-mono tracking-widest uppercase mt-1">HYGIENIC PROTOCOL</p>
+                            </div>
+
+                            <p class="text-xs text-mutedText leading-relaxed max-w-sm">
+                                "Our space represents a sanctuary where cleanliness, luxury and contemporary men's fashion converge to execute perfect self-confidence."
+                            </p>
+
+                            <div class="flex items-center space-x-3 text-xs font-mono text-accent">
+                                <span class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-1"></i> Sanitized</span>
+                                <span>•</span>
+                                <span class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-1"></i> Disposable</span>
+                                <span>•</span>
+                                <span class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-1"></i> Certified</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Why Choose Us Section -->
+    <section id="why-choose-us" class="py-24 relative overflow-hidden">
+        <div class="absolute -bottom-[15%] -right-[15%] w-[40%] h-[40%] rounded-full bg-accent/3 blur-[120px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <!-- Grid Layout -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Left Title/Details -->
+                <div class="lg:col-span-5">
+                    <span class="font-mono text-xs uppercase tracking-[0.2em] text-accent font-semibold block mb-3">Our Standards</span>
+                    <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl tracking-tight mb-6">Why Executive Gentlemen Choose Us</h2>
+                    <p class="text-mutedText text-base mb-8 leading-relaxed">
+                        We have raised the standards of male grooming in Hyderabad. We don't settle for average cuts; we deliver a premium aesthetic transformation.
+                    </p>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-3 text-white">
+                            <i data-lucide="check-circle" class="w-5 h-5 text-accent flex-shrink-0"></i>
+                            <span class="text-sm font-medium">Uncompromising attention to micro-details</span>
+                        </div>
+                        <div class="flex items-center space-x-3 text-white">
+                            <i data-lucide="check-circle" class="w-5 h-5 text-accent flex-shrink-0"></i>
+                            <span class="text-sm font-medium">Certified stylists trained in contemporary trends</span>
+                        </div>
+                        <div class="flex items-center space-x-3 text-white">
+                            <i data-lucide="check-circle" class="w-5 h-5 text-accent flex-shrink-0"></i>
+                            <span class="text-sm font-medium">State-of-the-art diagnostic leather barber chairs</span>
+                        </div>
+                        <div class="flex items-center space-x-3 text-white">
+                            <i data-lucide="check-circle" class="w-5 h-5 text-accent flex-shrink-0"></i>
+                            <span class="text-sm font-medium">Perfect 4.2-star Google review rating</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Bento Grid representation of Reasons -->
+                <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <!-- 1. Reviews -->
+                    <div class="bg-cardBg border border-borderCol p-8 relative flex flex-col justify-between group hover:border-accent transition-colors duration-300">
+                        <div class="text-accent mb-4"><i data-lucide="star" class="w-8 h-8 fill-accent"></i></div>
+                        <div>
+                            <h3 class="font-display font-bold text-lg text-white mb-2">38+ Happy Reviews</h3>
+                            <p class="text-xs text-mutedText leading-relaxed">
+                                Highly rated on Google reviews by elite gentlemen of Hyderabad. Meticulous customer satisfaction index.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 2. Rating -->
+                    <div class="bg-cardBg border border-borderCol p-8 relative flex flex-col justify-between group hover:border-accent transition-colors duration-300">
+                        <div class="text-accent mb-4"><i data-lucide="award" class="w-8 h-8"></i></div>
+                        <div>
+                            <h3 class="font-display font-bold text-lg text-white mb-2">4.2 Star Rating</h3>
+                            <p class="text-xs text-mutedText leading-relaxed">
+                                Our ratings stand as a testament to our premium craftsmanship, elite sanitization, and service standards.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 3. Barbers -->
+                    <div class="bg-cardBg border border-borderCol p-8 relative flex flex-col justify-between group hover:border-accent transition-colors duration-300">
+                        <div class="text-accent mb-4"><i data-lucide="users" class="w-8 h-8"></i></div>
+                        <div>
+                            <h3 class="font-display font-bold text-lg text-white mb-2">Experienced Barbers</h3>
+                            <p class="text-xs text-mutedText leading-relaxed">
+                                Our team comprises master stylists with years of intensive craftsmanship training in executive grooming.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 4. Premium Equipment -->
+                    <div class="bg-cardBg border border-borderCol p-8 relative flex flex-col justify-between group hover:border-accent transition-colors duration-300">
+                        <div class="text-accent mb-4"><i data-lucide="gem" class="w-8 h-8"></i></div>
+                        <div>
+                            <h3 class="font-display font-bold text-lg text-white mb-2">Comfortable Atmosphere</h3>
+                            <p class="text-xs text-mutedText leading-relaxed">
+                                Relax on premium leather seats in a fully air-conditioned lounge, complete with rich masculine ambient music.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Customer Testimonials Section -->
+    <section id="testimonials" class="py-24 bg-secondary/30 border-y border-borderCol relative overflow-hidden">
+        <div class="absolute -top-[15%] -left-[15%] w-[40%] h-[40%] rounded-full bg-accent/3 blur-[100px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="font-mono text-xs uppercase tracking-[0.2em] text-accent font-semibold block mb-3">Testimonials</span>
+                <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl tracking-tight mb-4">Grateful Gentlemen</h2>
+                <div class="w-20 h-[1px] bg-accent mx-auto mb-6"></div>
+                <p class="text-mutedText text-sm sm:text-base">
+                    Read the real experiences of gentlemen who trust Get Smart Hair Saloon as their dedicated styling partner.
+                </p>
+            </div>
+
+            <!-- Testimonials Grid (4 Reviews) -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Review 1 -->
+                <div class="bg-cardBg border border-borderCol p-8 relative flex flex-col justify-between group hover:border-accent transition-colors duration-300">
+                    <div>
+                        <!-- Stars -->
+                        <div class="flex items-center space-x-1 mb-6 text-accent">
+                            <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+                        </div>
+                        <p class="text-sm text-white font-medium italic mb-6 leading-relaxed">
+                            "Without a doubt, the most premium saloon experience in Hyderabad. The attention to detail during my skin fade haircut was absolutely phenomenal. They didn't just cut; they explained my hair pattern. Recommended!"
+                        </p>
+                    </div>
+                    <div class="flex items-center justify-between pt-6 border-t border-borderCol">
+                        <div>
+                            <span class="block text-sm font-bold text-white">Zain Ahmed</span>
+                            <span class="block text-[11px] font-mono text-mutedText mt-0.5">Verified Google Reviewer</span>
+                        </div>
+                        <span class="font-mono text-[10px] text-accent bg-accent/10 px-2 py-0.5">5.0 ★</span>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-cardBg border border-borderCol p-8 relative flex flex-col justify-between group hover:border-accent transition-colors duration-300">
+                    <div>
+                        <!-- Stars -->
+                        <div class="flex items-center space-x-1 mb-6 text-accent">
+                            <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+                        </div>
+                        <p class="text-sm text-white font-medium italic mb-6 leading-relaxed">
+                            "I visited Get Smart Hair Saloon for a complete beard trim and styling consultation. The barber was extremely professional, highly hygienic, and used top-quality beard balms. My beard shape looks incredible!"
+                        </p>
+                    </div>
+                    <div class="flex items-center justify-between pt-6 border-t border-borderCol">
+                        <div>
+                            <span class="block text-sm font-bold text-white">Kamran Khan</span>
+                            <span class="block text-[11px] font-mono text-mutedText mt-0.5">Verified Customer</span>
+                        </div>
+                        <span class="font-mono text-[10px] text-accent bg-accent/10 px-2 py-0.5">5.0 ★</span>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-cardBg border border-borderCol p-8 relative flex flex-col justify-between group hover:border-accent transition-colors duration-300">
+                    <div>
+                        <!-- Stars -->
+                        <div class="flex items-center space-x-1 mb-6 text-accent">
+                            <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+                            <i data-lucide="star" class="w-4 h-4 text-accent"></i>
+                        </div>
+                        <p class="text-sm text-white font-medium italic mb-6 leading-relaxed">
+                            "Finding a saloon that strictly follows hygienic tools practices in Hyderabad can be tough. But Get Smart executes this flawlessly. Everything is cleaned, and they use fresh disposables. Excellent haircut."
+                        </p>
+                    </div>
+                    <div class="flex items-center justify-between pt-6 border-t border-borderCol">
+                        <div>
+                            <span class="block text-sm font-bold text-white">Hamza Malik</span>
+                            <span class="block text-[11px] font-mono text-mutedText mt-0.5">Local Guide</span>
+                        </div>
+                        <span class="font-mono text-[10px] text-accent bg-accent/10 px-2 py-0.5">4.0 ★</span>
+                    </div>
+                </div>
+
+                <!-- Review 4 -->
+                <div class="bg-cardBg border border-borderCol p-8 relative flex flex-col justify-between group hover:border-accent transition-colors duration-300">
+                    <div>
+                        <!-- Stars -->
+                        <div class="flex items-center space-x-1 mb-6 text-accent">
+                            <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+                        </div>
+                        <p class="text-sm text-white font-medium italic mb-6 leading-relaxed">
+                            "Been getting haircuts from their team for months. They maintain consistency, have a very relaxed ambient environment, and their bookings are on time. The styling elixirs they use smell spectacular!"
+                        </p>
+                    </div>
+                    <div class="flex items-center justify-between pt-6 border-t border-borderCol">
+                        <div>
+                            <span class="block text-sm font-bold text-white">Bilal Shah</span>
+                            <span class="block text-[11px] font-mono text-mutedText mt-0.5">Regular Client</span>
+                        </div>
+                        <span class="font-mono text-[10px] text-accent bg-accent/10 px-2 py-0.5">5.0 ★</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Style Showcase Section -->
+    <section id="showcase" class="py-24 relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-[40%] h-[40%] rounded-full bg-accent/2 blur-[120px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="font-mono text-xs uppercase tracking-[0.2em] text-accent font-semibold block mb-3">Aesthetic Portfolio</span>
+                <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl tracking-tight mb-4">The Style Showcase</h2>
+                <div class="w-20 h-[1px] bg-accent mx-auto mb-6"></div>
+                <p class="text-mutedText text-sm sm:text-base">
+                    A conceptual look at our signature styling results. Pure geometric cards featuring layout guidelines, ready for actual client media replacements.
+                </p>
+            </div>
+
+            <!-- Showcase Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="showcase-card group bg-cardBg border border-borderCol p-4 relative overflow-hidden transition-all duration-300 hover:border-accent shadow-xl">
+                    <div class="aspect-[3/4] relative bg-gradient-to-b from-secondary to-primary flex flex-col justify-between p-6 overflow-hidden">
+                        <!-- Abstract Barber Line Graphic Overlay -->
+                        <div class="absolute inset-0 bg-[linear-gradient(45deg,#D4AF37_1px,transparent_1px)] bg-[size:30px_30px] opacity-10"></div>
+                        
+                        <!-- Top details -->
+                        <div class="flex items-center justify-between relative z-10">
+                            <span class="font-mono text-[10px] bg-accent text-primary px-2 py-0.5 font-bold uppercase tracking-wider">Style Code: 01</span>
+                            <i data-lucide="image" class="w-5 h-5 text-accent/50 group-hover:text-accent transition-colors duration-300"></i>
+                        </div>
+
+                        <!-- Mid Content: Instructions for client -->
+                        <div class="text-center py-8 relative z-10 group-hover:scale-105 transition-transform duration-500">
+                            <i data-lucide="scissors" class="w-10 h-10 text-accent/30 mx-auto mb-4 group-hover:text-accent group-hover:scale-110 transition-all duration-300"></i>
+                            <h4 class="font-display font-bold text-lg tracking-wider uppercase text-white">Signature Skin Fade</h4>
+                            <p class="font-mono text-[9px] text-accent tracking-[0.2em] uppercase mt-1">Ready for client photo</p>
+                        </div>
+
+                        <!-- Bottom details -->
+                        <div class="border-t border-borderCol pt-4 relative z-10">
+                            <p class="text-[10px] text-mutedText leading-relaxed">
+                                Seamless skin fade blend with sharp temple lining. Executed with premium razor systems.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="showcase-card group bg-cardBg border border-borderCol p-4 relative overflow-hidden transition-all duration-300 hover:border-accent shadow-xl">
+                    <div class="aspect-[3/4] relative bg-gradient-to-b from-secondary to-primary flex flex-col justify-between p-6 overflow-hidden">
+                        <!-- Abstract Barber Line Graphic Overlay -->
+                        <div class="absolute inset-0 bg-[linear-gradient(135deg,#D4AF37_1px,transparent_1px)] bg-[size:30px_30px] opacity-10"></div>
+
+                        <!-- Top details -->
+                        <div class="flex items-center justify-between relative z-10">
+                            <span class="font-mono text-[10px] bg-accent text-primary px-2 py-0.5 font-bold uppercase tracking-wider">Style Code: 02</span>
+                            <i data-lucide="image" class="w-5 h-5 text-accent/50 group-hover:text-accent transition-colors duration-300"></i>
+                        </div>
+
+                        <!-- Mid Content -->
+                        <div class="text-center py-8 relative z-10 group-hover:scale-105 transition-transform duration-500">
+                            <i data-lucide="crown" class="w-10 h-10 text-accent/30 mx-auto mb-4 group-hover:text-accent group-hover:scale-110 transition-all duration-300"></i>
+                            <h4 class="font-display font-bold text-lg tracking-wider uppercase text-white">Executive Beard Sculpt</h4>
+                            <p class="font-mono text-[9px] text-accent tracking-[0.2em] uppercase mt-1">Ready for client photo</p>
+                        </div>
+
+                        <!-- Bottom details -->
+                        <div class="border-t border-borderCol pt-4 relative z-10">
+                            <p class="text-[10px] text-mutedText leading-relaxed">
+                                Perfectly contoured beard line matching jaw profiles. Hydrated with premium oils.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="showcase-card group bg-cardBg border border-borderCol p-4 relative overflow-hidden transition-all duration-300 hover:border-accent shadow-xl">
+                    <div class="aspect-[3/4] relative bg-gradient-to-b from-secondary to-primary flex flex-col justify-between p-6 overflow-hidden">
+                        <!-- Abstract Barber Line Graphic Overlay -->
+                        <div class="absolute inset-0 bg-[radial-gradient(#D4AF37_1px,transparent_1px)] bg-[size:24px_24px] opacity-10"></div>
+
+                        <!-- Top details -->
+                        <div class="flex items-center justify-between relative z-10">
+                            <span class="font-mono text-[10px] bg-accent text-primary px-2 py-0.5 font-bold uppercase tracking-wider">Style Code: 03</span>
+                            <i data-lucide="image" class="w-5 h-5 text-accent/50 group-hover:text-accent transition-colors duration-300"></i>
+                        </div>
+
+                        <!-- Mid Content -->
+                        <div class="text-center py-8 relative z-10 group-hover:scale-105 transition-transform duration-500">
+                            <i data-lucide="sparkles" class="w-10 h-10 text-accent/30 mx-auto mb-4 group-hover:text-accent group-hover:scale-110 transition-all duration-300"></i>
+                            <h4 class="font-display font-bold text-lg tracking-wider uppercase text-white">Classic Pompadour</h4>
+                            <p class="font-mono text-[9px] text-accent tracking-[0.2em] uppercase mt-1">Ready for client photo</p>
+                        </div>
+
+                        <!-- Bottom details -->
+                        <div class="border-t border-borderCol pt-4 relative z-10">
+                            <p class="text-[10px] text-mutedText leading-relaxed">
+                                High-volume vintage look with a highly polished side partition and strong modern pomade hold.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Contact Section & Appointment Booking -->
+    <section id="contact" class="py-24 bg-secondary/30 border-t border-borderCol relative overflow-hidden">
+        <div class="absolute -top-[15%] -right-[15%] w-[40%] h-[40%] rounded-full bg-accent/3 blur-[100px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+                
+                <!-- Left Details & Booking Form -->
+                <div class="lg:col-span-7">
+                    <span class="font-mono text-xs uppercase tracking-[0.2em] text-accent font-semibold block mb-3">Join Us</span>
+                    <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl tracking-tight mb-6">Schedule Your Session</h2>
+                    <p class="text-mutedText text-base mb-10 leading-relaxed">
+                        Fill out the details below to book your premium grooming slot. Our team will verify availability and immediately confirm your booking via WhatsApp.
+                    </p>
+
+                    <!-- Interactive Appointment Booking Form -->
+                    <form id="booking-form" class="space-y-6">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <!-- Name -->
+                            <div class="flex flex-col">
+                                <label for="form-name" class="font-mono text-[10px] uppercase tracking-wider text-accent mb-2">Your Name <span class="text-red-500">*</span></label>
+                                <input type="text" id="form-name" required class="w-full bg-primary border border-borderCol focus:border-accent text-white px-4 py-3 text-sm focus:outline-none transition-colors duration-300" placeholder="e.g. Zain Ahmed">
+                            </div>
+
+                            <!-- Phone -->
+                            <div class="flex flex-col">
+                                <label for="form-phone" class="font-mono text-[10px] uppercase tracking-wider text-accent mb-2">Phone / WhatsApp Number <span class="text-red-500">*</span></label>
+                                <input type="tel" id="form-phone" required class="w-full bg-primary border border-borderCol focus:border-accent text-white px-4 py-3 text-sm focus:outline-none transition-colors duration-300" placeholder="e.g. +92 345 3602565">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                            <!-- Service Selection -->
+                            <div class="flex flex-col">
+                                <label for="form-service" class="font-mono text-[10px] uppercase tracking-wider text-accent mb-2">Select Service <span class="text-red-500">*</span></label>
+                                <select id="form-service" required class="w-full bg-primary border border-borderCol focus:border-accent text-white px-4 py-3 text-sm focus:outline-none transition-colors duration-300">
+                                    <option value="" disabled selected>Choose a Service</option>
+                                    <option value="Classic Haircut">Classic Haircut (PKR 1,500)</option>
+                                    <option value="Skin Fade">Skin Fade (PKR 1,800)</option>
+                                    <option value="Beard Styling">Beard Styling (PKR 1,200)</option>
+                                    <option value="Beard Trimming">Beard Trimming (PKR 800)</option>
+                                    <option value="Hair Wash">Hair Wash (PKR 600)</option>
+                                    <option value="Hair Coloring">Hair Coloring (PKR 3,000)</option>
+                                    <option value="Hair Spa">Hair Spa (PKR 3,500)</option>
+                                    <option value="Head Massage">Head Massage (PKR 1,000)</option>
+                                    <option value="Kids Haircut">Kids Haircut (PKR 1,000)</option>
+                                    <option value="Styling Consultation">Styling Consultation (Complimentary)</option>
+                                </select>
+                            </div>
+
+                            <!-- Date -->
+                            <div class="flex flex-col">
+                                <label for="form-date" class="font-mono text-[10px] uppercase tracking-wider text-accent mb-2">Preferred Date <span class="text-red-500">*</span></label>
+                                <input type="date" id="form-date" required class="w-full bg-primary border border-borderCol focus:border-accent text-white px-4 py-3 text-sm focus:outline-none transition-colors duration-300">
+                            </div>
+
+                            <!-- Time -->
+                            <div class="flex flex-col">
+                                <label for="form-time" class="font-mono text-[10px] uppercase tracking-wider text-accent mb-2">Preferred Time <span class="text-red-500">*</span></label>
+                                <select id="form-time" required class="w-full bg-primary border border-borderCol focus:border-accent text-white px-4 py-3 text-sm focus:outline-none transition-colors duration-300">
+                                    <option value="" disabled selected>Choose a Time</option>
+                                    <option value="11:00 AM">11:00 AM</option>
+                                    <option value="12:00 PM">12:00 PM</option>
+                                    <option value="01:00 PM">01:00 PM</option>
+                                    <option value="02:00 PM">02:00 PM</option>
+                                    <option value="03:00 PM">03:00 PM</option>
+                                    <option value="04:00 PM">04:00 PM</option>
+                                    <option value="05:00 PM">05:00 PM</option>
+                                    <option value="06:00 PM">06:00 PM</option>
+                                    <option value="07:00 PM">07:00 PM</option>
+                                    <option value="08:00 PM">08:00 PM</option>
+                                    <option value="09:00 PM">09:00 PM</option>
+                                    <option value="10:00 PM">10:00 PM</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Special Requests -->
+                        <div class="flex flex-col">
+                            <label for="form-message" class="font-mono text-[10px] uppercase tracking-wider text-accent mb-2">Special Stylist Requests / Message</label>
+                            <textarea id="form-message" rows="4" class="w-full bg-primary border border-borderCol focus:border-accent text-white px-4 py-3 text-sm focus:outline-none transition-colors duration-300 resize-none" placeholder="Let us know if you prefer a specific stylist or have any special scalp requests..."></textarea>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button type="submit" class="w-full py-4 bg-accent text-primary font-bold uppercase tracking-widest text-xs hover:bg-highlight hover:shadow-gold-glow transition-all duration-300">
+                            Book Appointment via WhatsApp
+                        </button>
+                    </form>
+
+                    <!-- Instant Call Option for Mobile -->
+                    <div class="mt-8 flex flex-col sm:flex-row items-center justify-between border-t border-borderCol pt-8 gap-4">
+                        <div class="flex items-center space-x-4">
+                            <div class="p-3 bg-secondary/80 border border-borderCol text-accent">
+                                <i data-lucide="phone" class="w-6 h-6 animate-pulse"></i>
+                            </div>
+                            <div>
+                                <span class="font-mono text-[10px] uppercase tracking-widest text-accent">Direct Call</span>
+                                <span class="block text-sm font-bold text-white mt-0.5">+92 345 3602565</span>
+                            </div>
+                        </div>
+                        <a href="tel:+923453602565" class="w-full sm:w-auto text-center px-6 py-3.5 border border-accent/40 text-white hover:border-accent hover:bg-secondary/40 font-bold uppercase tracking-widest text-xs transition-colors duration-300">
+                            Call Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Address, Hours & Google Maps -->
+                <div class="lg:col-span-5 space-y-8">
+                    <!-- Location Info Card -->
+                    <div class="bg-cardBg border border-borderCol p-8 relative overflow-hidden shadow-xl">
+                        <div class="absolute top-0 right-0 w-3 h-3 border-t border-r border-accent"></div>
+                        <div class="absolute bottom-0 left-0 w-3 h-3 border-b border-l border-accent"></div>
+
+                        <h3 class="font-display font-bold text-xl uppercase tracking-wider text-white mb-6">Salon Headquarters</h3>
+                        
+                        <div class="space-y-6">
+                            <!-- Address -->
+                            <div class="flex items-start">
+                                <i data-lucide="map-pin" class="w-5 h-5 text-accent flex-shrink-0 mt-0.5 mr-4"></i>
+                                <div>
+                                    <span class="block font-mono text-[10px] uppercase tracking-widest text-accent mb-1">Address</span>
+                                    <p class="text-sm text-white font-medium leading-relaxed">
+                                        5 Auto Bahn Road,<br>
+                                        Hyderabad, Pakistan
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Phone -->
+                            <div class="flex items-start">
+                                <i data-lucide="phone-call" class="w-5 h-5 text-accent flex-shrink-0 mt-0.5 mr-4"></i>
+                                <div>
+                                    <span class="block font-mono text-[10px] uppercase tracking-widest text-accent mb-1">Phone / WhatsApp</span>
+                                    <p class="text-sm text-white font-medium">
+                                        +92 345 3602565
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Google Rating -->
+                            <div class="flex items-start">
+                                <i data-lucide="star" class="w-5 h-5 text-accent flex-shrink-0 mt-0.5 mr-4 fill-accent"></i>
+                                <div>
+                                    <span class="block font-mono text-[10px] uppercase tracking-widest text-accent mb-1">Google Reviews</span>
+                                    <p class="text-sm text-white font-medium">
+                                        4.2 Stars (38+ Verified Reviews)
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Business Hours Card -->
+                    <div class="bg-cardBg border border-borderCol p-8 relative overflow-hidden shadow-xl">
+                        <div class="absolute top-0 right-0 w-3 h-3 border-t border-r border-accent"></div>
+                        <div class="absolute bottom-0 left-0 w-3 h-3 border-b border-l border-accent"></div>
+
+                        <h3 class="font-display font-bold text-xl uppercase tracking-wider text-white mb-6">Business Hours</h3>
+                        
+                        <div class="space-y-3 font-mono text-xs">
+                            <div class="flex items-center justify-between border-b border-borderCol/50 pb-2">
+                                <span class="text-mutedText">Monday - Thursday</span>
+                                <span class="text-white font-semibold">11:00 AM - 10:00 PM</span>
+                            </div>
+                            <div class="flex items-center justify-between border-b border-borderCol/50 pb-2">
+                                <span class="text-mutedText">Friday</span>
+                                <span class="text-white font-semibold">02:00 PM - 11:00 PM</span>
+                            </div>
+                            <div class="flex items-center justify-between border-b border-borderCol/50 pb-2">
+                                <span class="text-mutedText">Saturday - Sunday</span>
+                                <span class="text-white font-semibold">11:00 AM - 11:00 PM</span>
+                            </div>
+                            <div class="pt-2 text-[10px] text-accent leading-relaxed italic">
+                                * Friday hours adjusted for congregational Jumuah prayers.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Embedded Google Map -->
+                    <div class="border border-borderCol bg-cardBg p-2 shadow-xl">
+                        <div class="aspect-video w-full overflow-hidden relative">
+                            <!-- High quality Google Map embed pointing to Auto Bahn Road, Hyderabad, Pakistan -->
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14408.828659691913!2d68.35123491410191!3d25.381156847050367!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x394c70ecd774db81%3A0xe7261ca783f9df1!2sAuto%20Bhan%20Rd%2C%20Latifabad%2C%20Hyderabad%2C%20Sindh%2C%20Pakistan!5e0!3m2!1sen!2s!4v1700000000000!5m2!1sen!2s" 
+                                class="absolute top-0 left-0 w-full h-full border-0 grayscale opacity-85 hover:grayscale-0 hover:opacity-100 transition-all duration-500" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade"
+                                title="Get Smart Hair Saloon Location Map">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Footer -->
+    <footer class="bg-primary pt-20 pb-10 border-t border-borderCol relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 pb-16 border-b border-borderCol">
+                
+                <!-- Brand details column -->
+                <div class="lg:col-span-4 space-y-6">
+                    <a href="#home" class="flex flex-col">
+                        <span class="font-display font-bold text-2xl tracking-[0.15em] text-white">GET SMART</span>
+                        <span class="font-mono text-[10px] tracking-[0.45em] text-accent font-semibold -mt-1 uppercase">Hair Saloon</span>
+                    </a>
+                    <p class="text-xs text-mutedText leading-relaxed max-w-sm">
+                        Providing premium men's haircuts, razor shave detailing, and therapeutic massage care in Hyderabad, Pakistan. Elevating male grooming to custom artistry.
+                    </p>
+                    <!-- Social icons -->
+                    <div class="flex items-center space-x-4">
+                        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="p-2 border border-borderCol text-mutedText hover:text-accent hover:border-accent transition-all duration-300" aria-label="Facebook">
+                            <i data-lucide="facebook" class="w-4 h-4"></i>
+                        </a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="p-2 border border-borderCol text-mutedText hover:text-accent hover:border-accent transition-all duration-300" aria-label="Instagram">
+                            <i data-lucide="instagram" class="w-4 h-4"></i>
+                        </a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="p-2 border border-borderCol text-mutedText hover:text-accent hover:border-accent transition-all duration-300" aria-label="Twitter">
+                            <i data-lucide="twitter" class="w-4 h-4"></i>
+                        </a>
+                        <a href="https://wa.me/923453602565" target="_blank" rel="noopener noreferrer" class="p-2 border border-borderCol text-mutedText hover:text-accent hover:border-accent transition-all duration-300" aria-label="WhatsApp">
+                            <i data-lucide="message-square" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick links -->
+                <div class="lg:col-span-2 space-y-6">
+                    <h4 class="font-display font-bold text-sm uppercase tracking-widest text-white border-l-2 border-accent pl-3">Navigation</h4>
+                    <ul class="space-y-3 text-xs font-mono">
+                        <li><a href="#home" class="text-mutedText hover:text-accent transition-colors duration-300 block">Home</a></li>
+                        <li><a href="#about" class="text-mutedText hover:text-accent transition-colors duration-300 block">About Us</a></li>
+                        <li><a href="#services" class="text-mutedText hover:text-accent transition-colors duration-300 block">Our Services</a></li>
+                        <li><a href="#experience" class="text-mutedText hover:text-accent transition-colors duration-300 block">Experience</a></li>
+                        <li><a href="#showcase" class="text-mutedText hover:text-accent transition-colors duration-300 block">Style Showcase</a></li>
+                        <li><a href="#contact" class="text-mutedText hover:text-accent transition-colors duration-300 block">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Grooming Services Column -->
+                <div class="lg:col-span-3 space-y-6">
+                    <h4 class="font-display font-bold text-sm uppercase tracking-widest text-white border-l-2 border-accent pl-3">Our Services</h4>
+                    <ul class="space-y-3 text-xs font-mono">
+                        <li><a href="#services" class="text-mutedText hover:text-accent transition-colors duration-300 block">Classic Haircut</a></li>
+                        <li><a href="#services" class="text-mutedText hover:text-accent transition-colors duration-300 block">Precision Skin Fade</a></li>
+                        <li><a href="#services" class="text-mutedText hover:text-accent transition-colors duration-300 block">Executive Beard Sculpting</a></li>
+                        <li><a href="#services" class="text-mutedText hover:text-accent transition-colors duration-300 block">Clarifying Hair Spa</a></li>
+                        <li><a href="#services" class="text-mutedText hover:text-accent transition-colors duration-300 block">Scalp Therapeutic Massage</a></li>
+                        <li><a href="#styling-consultation" class="text-mutedText hover:text-accent transition-colors duration-300 block">Complimentary Consultation</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contacts -->
+                <div class="lg:col-span-3 space-y-6">
+                    <h4 class="font-display font-bold text-sm uppercase tracking-widest text-white border-l-2 border-accent pl-3">Contact Info</h4>
+                    <ul class="space-y-3 text-xs font-mono text-mutedText">
+                        <li class="flex items-start">
+                            <i data-lucide="map-pin" class="w-4 h-4 mr-2 text-accent mt-0.5 flex-shrink-0"></i>
+                            <span>5 Auto Bahn Road, Latifabad, Hyderabad, Pakistan</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-lucide="phone" class="w-4 h-4 mr-2 text-accent flex-shrink-0"></i>
+                            <span>+92 345 3602565</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-lucide="message-square" class="w-4 h-4 mr-2 text-accent flex-shrink-0"></i>
+                            <span>+92 345 3602565 (WhatsApp)</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-lucide="star" class="w-4 h-4 mr-2 text-accent flex-shrink-0 fill-accent"></i>
+                            <span>4.2 Stars (38+ Google Reviews)</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Trademark & copyright -->
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-mutedText">
+                <p>&copy; 2026 Get Smart Hair Saloon. All Rights Reserved.</p>
+                <div class="flex items-center space-x-6">
+                    <span class="hover:text-accent transition-colors cursor-pointer">Privacy Code</span>
+                    <span class="hover:text-accent transition-colors cursor-pointer">Grooming Terms</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- STICKY FLOATING ELEMENTS -->
+    
+    <!-- Floating Sticky WhatsApp Icon -->
+    <a href="https://wa.me/923453602565?text=Hello%20Get%20Smart%20Hair%20Saloon%2C%20I%20would%20like%20to%20book%20a%20haircut%20appointment." target="_blank" rel="noopener noreferrer" class="fixed bottom-6 right-6 z-40 bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-2xl transition-all duration-300 hover:scale-110 group" aria-label="Book on WhatsApp">
+        <i data-lucide="message-circle" class="w-6 h-6 fill-white text-green-500"></i>
+        <!-- Ripple visual effect -->
+        <span class="absolute inset-0 rounded-full border-4 border-green-500 opacity-75 animate-ping -z-10 group-hover:hidden"></span>
+    </a>
+
+    <!-- Floating Sticky Direct Call Icon for Mobile -->
+    <a href="tel:+923453602565" class="fixed bottom-6 left-6 z-40 sm:hidden bg-accent text-primary p-4 rounded-full shadow-2xl transition-all duration-300 hover:scale-110" aria-label="Call Saloon">
+        <i data-lucide="phone" class="w-6 h-6"></i>
+    </a>
+
+    <!-- Floating Back to Top Button -->
+    <button id="back-to-top" class="fixed bottom-24 right-6 z-40 bg-secondary border border-accent/20 text-accent p-3 shadow-2xl transition-all duration-300 opacity-0 pointer-events-none hover:bg-accent hover:text-primary" aria-label="Back To Top">
+        <i data-lucide="arrow-up" class="w-5 h-5"></i>
+    </button>
+
+    <!-- Custom JavaScript Link -->
+    <script src="script.js"></script>
+</body>
+</html>
